@@ -1,12 +1,69 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import StarField from '@/components/StarField';
+import HeroSection from '@/components/HeroSection';
+import AboutSection from '@/components/AboutSection';
+import TimelineSection from '@/components/TimelineSection';
+import GallerySection from '@/components/GallerySection';
+import SponsorsSection from '@/components/SponsorsSection';
+import CTASection from '@/components/CTASection';
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="relative min-h-screen overflow-x-hidden">
+      {/* Animated Star Field Background */}
+      <StarField />
+      
+      {/* Main Content */}
+      <main className="relative z-10">
+        <HeroSection />
+        <AboutSection />
+        <TimelineSection />
+        <GallerySection />
+        <SponsorsSection />
+        <CTASection />
+      </main>
+      
+      {/* Footer */}
+      <footer className="relative z-10 py-12 px-4 border-t border-space-border">
+        <div className="max-w-7xl mx-auto text-center">
+          <div className="mb-8">
+            <h3 className="font-display text-2xl font-bold text-primary-electric mb-4">
+              NASA Space Apps Challenge 2025
+            </h3>
+            <p className="text-space-gray max-w-2xl mx-auto">
+              The largest annual global hackathon focused on space exploration and innovation. 
+              Join us in solving challenges that matter to humanity's future in space.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <h4 className="font-semibold text-accent-electric mb-3">Event</h4>
+              <p className="text-space-gray">October 4-5, 2025</p>
+              <p className="text-space-gray">48 Hours</p>
+              <p className="text-space-gray">Global Event</p>
+            </div>
+            <div>
+              <h4 className="font-semibold text-accent-electric mb-3">Connect</h4>
+              <p className="text-space-gray">spaceapps2025@example.com</p>
+              <p className="text-space-gray">@SpaceAppsChallenge</p>
+              <p className="text-space-gray">#SpaceApps2025</p>
+            </div>
+            <div>
+              <h4 className="font-semibold text-accent-electric mb-3">Partners</h4>
+              <p className="text-space-gray">NASA</p>
+              <p className="text-space-gray">Local Organizations</p>
+              <p className="text-space-gray">Tech Community</p>
+            </div>
+          </div>
+          
+          <div className="pt-8 border-t border-space-border">
+            <p className="text-space-gray">
+              © 2025 NASA Space Apps Challenge. All rights reserved. 
+              Made with ❤️ for space innovation.
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 };
