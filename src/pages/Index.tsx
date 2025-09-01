@@ -27,39 +27,39 @@ const Index = () => {
         <div className="max-w-7xl mx-auto text-center">
           <div className="mb-8">
             <h3 className="font-display text-2xl font-bold text-primary-electric mb-4">
-              NASA Space Apps Challenge 2025
+              NASA Space Apps Challenge 2025 – Kanjirappally
             </h3>
             <p className="text-space-gray max-w-2xl mx-auto">
-              The largest annual global hackathon focused on space exploration and innovation. 
-              Join us in solving challenges that matter to humanity's future in space.
+              Join the world's largest space and science hackathon at Amal Jyothi College of Engineering. 
+              Collaborate to solve real-world problems using NASA's open data.
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>
               <h4 className="font-semibold text-accent-electric mb-3">Event</h4>
-              <p className="text-space-gray">October 4-5, 2025</p>
-              <p className="text-space-gray">48 Hours</p>
-              <p className="text-space-gray">Global Event</p>
+              <p className="text-space-gray">October 4–5, 2025</p>
+              <p className="text-space-gray">Amal Jyothi College of Engineering</p>
+              <p className="text-space-gray">Kanjirappally, Kerala</p>
             </div>
             <div>
               <h4 className="font-semibold text-accent-electric mb-3">Connect</h4>
-              <p className="text-space-gray">spaceapps2025@example.com</p>
-              <p className="text-space-gray">@SpaceAppsChallenge</p>
-              <p className="text-space-gray">#SpaceApps2025</p>
+              <p className="text-space-gray">spaceapps.kanjirappally@example.com</p>
+              <p className="text-space-gray">@SpaceAppsKanjirappally</p>
+              <p className="text-space-gray">#SpaceAppsKanjirappally</p>
             </div>
             <div>
               <h4 className="font-semibold text-accent-electric mb-3">Partners</h4>
               <p className="text-space-gray">NASA</p>
-              <p className="text-space-gray">Local Organizations</p>
-              <p className="text-space-gray">Tech Community</p>
+              <p className="text-space-gray">Amal Jyothi College of Engineering</p>
+              <p className="text-space-gray">Local Tech Community</p>
             </div>
           </div>
           
           <div className="pt-8 border-t border-space-border">
             <p className="text-space-gray">
-              © 2025 NASA Space Apps Challenge. All rights reserved. 
-              Made with ❤️ for space innovation.
+              © 2025 NASA Space Apps Challenge – Kanjirappally. All rights reserved. 
+              Made with ❤️ for space innovation at Amal Jyothi College of Engineering.
             </p>
           </div>
         </div>

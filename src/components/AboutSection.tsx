@@ -33,9 +33,9 @@ const AboutSection = () => {
             <span className="text-primary-electric">Event</span>
           </h2>
           <p className="text-xl md:text-2xl text-space-gray max-w-4xl mx-auto leading-relaxed">
-            The NASA Space Apps Challenge is an annual global event that brings together 
-            coders, designers, engineers, entrepreneurs, artists, and storytellers to 
-            solve challenges in space exploration.
+            We're thrilled to invite you to the Kanjirappally edition of NASA Space Apps Challenge 2025! 
+            Students, developers, designers, entrepreneurs, and space enthusiasts can collaborate to 
+            solve real-world problems using NASA's open data.
           </p>
         </div>
 

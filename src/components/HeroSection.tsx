@@ -27,17 +27,18 @@ const HeroSection = () => {
       <div className="relative z-10 text-center px-4 max-w-6xl mx-auto">
         <div className="mb-8">
           <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold mb-6 text-glow leading-tight">
-            Registration for the{' '}
-            <span className="text-accent-electric text-glow-accent">2025</span>{' '}
-            NASA Space Apps Challenge{' '}
-            <span className="text-primary-electric">is now open!</span>
+            Welcome to{' '}
+            <span className="text-accent-electric text-glow-accent">NASA Space Apps Challenge 2025</span>{' '}
+            <span className="text-primary-electric">– Kanjirappally</span>
           </h1>
           
           <p className="text-xl md:text-2xl lg:text-3xl text-space-gray mb-12 max-w-4xl mx-auto leading-relaxed">
-            Be a part of the{' '}
-            <span className="text-primary-electric font-semibold">largest annual global hackathon</span>{' '}
+            Join the{' '}
+            <span className="text-primary-electric font-semibold">world's largest space and science hackathon</span>{' '}
             on{' '}
-            <span className="text-accent-electric font-semibold">October 4-5</span>
+            <span className="text-accent-electric font-semibold">October 4–5</span>{' '}
+            at{' '}
+            <span className="text-primary-electric font-semibold">Amal Jyothi College of Engineering</span>
           </p>
         </div>
 

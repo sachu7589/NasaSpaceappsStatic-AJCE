@@ -80,11 +80,34 @@ const TimelineSection = () => {
         <div className="text-center mb-16">
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-glow">
             Event{' '}
-            <span className="text-accent-electric">Schedule</span>
+            <span className="text-accent-electric">Overview</span>
           </h2>
           <p className="text-xl md:text-2xl text-space-gray max-w-3xl mx-auto">
             48 hours of intensive innovation, collaboration, and space exploration
           </p>
+        </div>
+
+        {/* Event Details Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <div className="card-space p-8 text-center">
+            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4">
+              Dates
+            </div>
+            <p className="text-space-gray text-lg">October 4–5, 2025</p>
+          </div>
+          <div className="card-space p-8 text-center">
+            <div className="text-3xl md:text-4xl font-display font-bold text-accent-electric mb-4">
+              Venue
+            </div>
+            <p className="text-space-gray text-lg">Amal Jyothi College of Engineering</p>
+            <p className="text-space-gray">Autonomous, Kanjirappally, Kerala</p>
+          </div>
+          <div className="card-space p-8 text-center">
+            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4">
+              Format
+            </div>
+            <p className="text-space-gray text-lg">Virtual + In-person Hybrid</p>
+          </div>
         </div>
 
         <div className="space-y-16">
@@ -123,15 +146,25 @@ const TimelineSection = () => {
           ))}
         </div>
 
-        {/* Important Note */}
+        {/* Registration Details */}
         <div className="mt-16 card-space p-8 text-center bg-gradient-to-r from-primary-dark/20 to-accent-dark/20 border-primary-electric/30">
-          <h3 className="font-display text-2xl font-bold text-primary-electric mb-4">
-            Important Information
+          <h3 className="font-display text-2xl font-bold text-primary-electric mb-6">
+            Registration Details
           </h3>
-          <p className="text-space-gray text-lg leading-relaxed">
-            All times are local. Meals, refreshments, and workspace will be provided throughout the event. 
-            Bring your laptop, chargers, and creative energy!
-          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-lg">
+            <div>
+              <div className="text-accent-electric font-semibold mb-2">Participation</div>
+              <p className="text-space-gray">Free to participate</p>
+            </div>
+            <div>
+              <div className="text-accent-electric font-semibold mb-2">Team Size</div>
+              <p className="text-space-gray">1–6 members</p>
+            </div>
+            <div>
+              <div className="text-accent-electric font-semibold mb-2">Open to All</div>
+              <p className="text-space-gray">Students, professionals, hobbyists, creators, thinkers</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
