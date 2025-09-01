@@ -1,26 +1,26 @@
-import { Satellite, Globe, Lightbulb, Trophy, Users } from 'lucide-react';
+import { Satellite, Globe, Lightbulb, Trophy } from 'lucide-react';
 
 const AboutSection = () => {
   const features = [
     {
-      icon: <Lightbulb className="w-8 h-8" />,
-      title: "Innovation",
-      description: "Tackle real NASA challenges using space data and cutting-edge technology to create groundbreaking solutions."
-    },
-    {
-      icon: <Users className="w-8 h-8" />,
-      title: "Collaboration",
-      description: "Connect with diverse innovators worldwide in the largest space-focused hackathon community."
+      icon: <Satellite className="w-8 h-8" />,
+      title: "Space Innovation",
+      description: "Tackle real NASA challenges using space data and cutting-edge technology."
     },
     {
       icon: <Globe className="w-8 h-8" />,
-      title: "Impact",
-      description: "Transform complex space problems into innovative solutions that could help humanity explore space."
+      title: "Global Community",
+      description: "Connect with innovators worldwide in the largest space-focused hackathon."
+    },
+    {
+      icon: <Lightbulb className="w-8 h-8" />,
+      title: "Creative Solutions",
+      description: "Transform complex space problems into innovative, impactful solutions."
     },
     {
       icon: <Trophy className="w-8 h-8" />,
-      title: "Recognition",
-      description: "Compete for amazing prizes and recognition from NASA and industry partners."
+      title: "Win Amazing Prizes",
+      description: "Compete for prizes and recognition from NASA and industry partners."
     }
   ];
 
@@ -43,9 +43,9 @@ const AboutSection = () => {
           {features.map((feature, index) => (
             <div 
               key={index}
-              className="card-space text-center group hover:shadow-[0_0_30px_rgba(59,130,246,0.2)] transition-all duration-500"
+              className="card-space text-center group"
             >
-              <div className="text-primary-electric mb-6 flex justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 drop-shadow-[0_0_15px_rgba(59,130,246,0.5)]">
+              <div className="text-primary-electric mb-6 flex justify-center group-hover:scale-110 transition-transform duration-300">
                 {feature.icon}
               </div>
               <h3 className="font-display text-xl font-semibold mb-4 text-accent-electric">

@@ -35,23 +35,25 @@ const GallerySection = () => {
           </p>
         </div>
 
+        {/* Main Gallery Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {galleryImages.map((image, index) => (
             <div 
               key={index}
-              className="card-space group overflow-hidden hover:shadow-[0_0_40px_rgba(255,215,0,0.3)] transition-all duration-500"
+              className="gallery-item group cursor-pointer"
             >
-              <img 
-                src={image.src}
-                alt={image.title}
-                className="w-full h-64 object-cover transition-all duration-700 group-hover:scale-125 group-hover:brightness-110"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-space-deep/95 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end transform translate-y-4 group-hover:translate-y-0">
-                <div className="p-6 w-full">
-                  <h3 className="font-display text-xl font-bold text-accent-electric mb-2 drop-shadow-[0_0_10px_rgba(255,215,0,0.5)]">
+              <div className="relative overflow-hidden rounded-lg">
+                <img 
+                  src={image.src}
+                  alt={image.title}
+                  className="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-space-deep/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                  <h3 className="font-display text-xl font-bold text-space-white mb-2">
                     {image.title}
                   </h3>
-                  <p className="text-space-gray">
+                  <p className="text-space-gray text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
                     {image.description}
                   </p>
                 </div>
