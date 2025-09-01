@@ -19,7 +19,7 @@ const CTASection = () => {
           </p>
 
           <div className="space-y-6 md:space-y-0 md:space-x-6 md:flex md:justify-center md:items-center">
-            <Button className="btn-hero text-2xl md:text-3xl px-12 py-6 h-auto">
+            <Button className="btn-hero text-2xl md:text-3xl px-16 py-6 h-auto animate-pulse hover:animate-none">
               REGISTER NOW
               <ArrowRight className="ml-4 w-8 h-8" />
             </Button>

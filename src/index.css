@@ -87,23 +87,15 @@
 }
 
 @layer components {
-  /* Hero Button Styles */
+  /* Button Styles */
   .btn-hero {
-    @apply relative overflow-hidden px-12 py-4 text-xl font-bold tracking-wider;
-    background: var(--gradient-golden);
-    color: hsl(var(--space-deep));
-    border-radius: var(--radius);
-    box-shadow: var(--glow-accent);
-    transition: var(--transition-smooth);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    @apply bg-gradient-to-r from-yellow-electric to-yellow-glow text-space-deep font-display font-bold text-lg
+    shadow-[0_0_30px_rgba(255,215,0,0.5)] hover:shadow-[0_0_50px_rgba(255,215,0,0.8)]
+    transform hover:scale-110 transition-all duration-300 hover:-translate-y-1
+    border border-yellow-electric/30 hover:border-yellow-electric
+    relative overflow-hidden;
   }
-  
-  .btn-hero:hover {
-    transform: translateY(-2px) scale(1.02);
-    box-shadow: var(--glow-accent), 0 10px 25px hsl(var(--yellow-electric) / 0.2);
-  }
-  
+
   .btn-hero::before {
     content: '';
     position: absolute;
@@ -111,12 +103,56 @@
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, hsl(var(--space-white) / 0.2), transparent);
-    transition: left 0.5s;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: all 0.5s;
   }
-  
+
   .btn-hero:hover::before {
     left: 100%;
+  }
+
+  /* Enhanced 3D Elements */
+  .float-3d {
+    animation: float3d 6s ease-in-out infinite;
+  }
+
+  .float-3d-delayed {
+    animation: float3d 6s ease-in-out infinite;
+    animation-delay: -2s;
+  }
+
+  .float-3d-slow {
+    animation: float3d 8s ease-in-out infinite;
+    animation-delay: -4s;
+  }
+
+  @keyframes float3d {
+    0%, 100% { 
+      transform: translateY(0) rotateY(0deg) rotateX(0deg);
+    }
+    25% { 
+      transform: translateY(-20px) rotateY(90deg) rotateX(10deg);
+    }
+    50% { 
+      transform: translateY(-10px) rotateY(180deg) rotateX(0deg);
+    }
+    75% { 
+      transform: translateY(-30px) rotateY(270deg) rotateX(-10deg);
+    }
+  }
+
+  /* Digital Grid Effect */
+  .digital-grid {
+    background-image: 
+      linear-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: gridMove 20s linear infinite;
+  }
+
+  @keyframes gridMove {
+    0% { background-position: 0 0; }
+    100% { background-position: 50px 50px; }
   }
   
   /* Electric Button Styles */

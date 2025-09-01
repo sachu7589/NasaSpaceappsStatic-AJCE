@@ -89,21 +89,21 @@ const TimelineSection = () => {
 
         {/* Event Details Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          <div className="card-space p-8 text-center">
-            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4">
+          <div className="card-space p-8 text-center group hover:shadow-[0_0_30px_rgba(59,130,246,0.3)] transition-all duration-500 hover:-translate-y-2">
+            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4 drop-shadow-[0_0_15px_rgba(59,130,246,0.5)]">
               Dates
             </div>
             <p className="text-space-gray text-lg">October 4–5, 2025</p>
           </div>
-          <div className="card-space p-8 text-center">
-            <div className="text-3xl md:text-4xl font-display font-bold text-accent-electric mb-4">
+          <div className="card-space p-8 text-center group hover:shadow-[0_0_30px_rgba(255,215,0,0.3)] transition-all duration-500 hover:-translate-y-2">
+            <div className="text-3xl md:text-4xl font-display font-bold text-accent-electric mb-4 drop-shadow-[0_0_15px_rgba(255,215,0,0.5)]">
               Venue
             </div>
             <p className="text-space-gray text-lg">Amal Jyothi College of Engineering</p>
             <p className="text-space-gray">Autonomous, Kanjirappally, Kerala</p>
           </div>
-          <div className="card-space p-8 text-center">
-            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4">
+          <div className="card-space p-8 text-center group hover:shadow-[0_0_30px_rgba(59,130,246,0.3)] transition-all duration-500 hover:-translate-y-2">
+            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-4 drop-shadow-[0_0_15px_rgba(59,130,246,0.5)]">
               Format
             </div>
             <p className="text-space-gray text-lg">Virtual + In-person Hybrid</p>
