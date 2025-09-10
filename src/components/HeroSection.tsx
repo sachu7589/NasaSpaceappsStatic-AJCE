@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import heroSpaceImage from '@/assets/hero-space.jpg';
 import { Rocket, Calendar, Users } from 'lucide-react';
+import CountdownTimer from './CountdownTimer';
 
 const HeroSection = () => {
   return (
@@ -43,32 +44,25 @@ const HeroSection = () => {
         </div>
 
         {/* CTA Button */}
-        <div className="mb-16">
+        <div className="mb-8">
           <Button className="btn-hero text-2xl md:text-3xl px-16 py-6 h-auto">
             REGISTER NOW
           </Button>
         </div>
 
-        {/* Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-          <div className="card-space p-6 pulse-glow">
-            <div className="text-3xl md:text-4xl font-display font-bold text-accent-electric mb-2">
-              48hrs
-            </div>
-            <div className="text-space-gray">Of Innovation</div>
-          </div>
-          <div className="card-space p-6 pulse-glow">
-            <div className="text-3xl md:text-4xl font-display font-bold text-primary-electric mb-2">
-              Global
-            </div>
-            <div className="text-space-gray">Collaboration</div>
-          </div>
-          <div className="card-space p-6 pulse-glow">
-            <div className="text-3xl md:text-4xl font-display font-bold text-accent-electric mb-2">
-              Space
-            </div>
-            <div className="text-space-gray">Solutions</div>
-          </div>
+        {/* Event Info */}
+        <div className="text-center mb-6">
+          <h3 className="text-xl md:text-2xl font-display font-bold text-glow mb-2">
+            Event Starts In
+          </h3>
+          <p className="text-space-gray text-lg">
+            October 4, 2025 • 10:00 AM
+          </p>
+        </div>
+
+        {/* Countdown Timer */}
+        <div className="mb-16">
+          <CountdownTimer />
         </div>
       </div>
     </section>

@@ -65,11 +65,11 @@ const GallerySection = () => {
         {/* Stats Section */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div className="text-center card-space p-6">
-            <div className="text-4xl font-display font-bold text-accent-electric mb-2">500+</div>
+            <div className="text-4xl font-display font-bold text-accent-electric mb-2">1500+</div>
             <div className="text-space-gray">Participants</div>
           </div>
           <div className="text-center card-space p-6">
-            <div className="text-4xl font-display font-bold text-primary-electric mb-2">50+</div>
+            <div className="text-4xl font-display font-bold text-primary-electric mb-2">300+</div>
             <div className="text-space-gray">Teams</div>
           </div>
           <div className="text-center card-space p-6">

@@ -41,10 +41,10 @@ const CTASection = () => {
               Have questions about the event?
             </p>
             <a 
-              href="mailto:spaceapps2025@example.com" 
+              href="mailto:nasaspaceapps@ajce.in" 
               className="text-primary-electric hover:text-primary-glow transition-colors"
             >
-              spaceapps2025@example.com
+              nasaspaceapps@ajce.in
             </a>
           </div>
           
